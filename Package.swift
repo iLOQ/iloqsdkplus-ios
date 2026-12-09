@@ -1,8 +1,8 @@
 // swift-tools-version:5.6
 import PackageDescription
 
-let remoteKotlinUrl = "https://repository.iloq.com:8444/repository/maven-iloq-sdk-plus/com/iloq/mobile/iLOQSdkPlus/sdk-ios/3.5.1752/sdk-ios-3.5.1752.zip"
-let remoteKotlinChecksum = "e3547e1d07d7ce8afc8795f21ae25853b5b3ee4e94d8c0df40726bd5dd1d4494"
+let remoteKotlinUrl = "https://repository.iloq.com:8444/repository/maven-iloq-sdk-plus/com/iloq/mobile/iLOQSdkPlus/sdk-ios/3.7.1818/sdk-ios-3.7.1818.zip"
+let remoteKotlinChecksum = "5ca184de8d688b4a4524f328bfa1e4dd6fbf0ed7342fded2fe476bb3bc19c5bb"
 let packageName = "iLOQSdkPlus"
 
 let package = Package(
@@ -38,13 +38,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "iLOQKeyUpdaterBinary",
-            url: "https://repository.iloq.com:8444/repository/maven-iloq-sdk-plus/com/iloq/ios/iLoqMobileKeyUpdater/1.0.120/iLoqMobileKeyUpdater-1.0.120-20260515_141058.zip",
-            checksum: "1fd0ba6ea52dc091a0bf642053b02adb17cb0d548573b4ef31616cbbd51ca813"
+            url: "https://repository.iloq.com:8444/repository/maven-iloq-sdk-plus/com/iloq/ios/iLoqMobileKeyUpdater/1.2.144/iLoqMobileKeyUpdater-1.2.144.zip",
+            checksum: "77fa28b0e146e2a5306a00590e57a08fd502438c1b45d59c5df00aac205e935f"
         ),
         .binaryTarget(
             name: "iLOQLockCommunicationSDKBinary",
-            url: "https://repository.iloq.com:8444/repository/maven-iloq-sdk-plus/com/iloq/ios/iLoqLockCommunicationSDK/1.7.457/iLoqLockCommunicationSDK-1.7.457.zip",
-            checksum: "06edf77ea8a0c94d3c1af7603a9344e6172b0e0fa14db3b349d96f1ac6a6323d"
+            url: "https://repository.iloq.com:8444/repository/maven-iloq-sdk-plus/com/iloq/ios/iLoqLockCommunicationSDK/1.8.549/iLoqLockCommunicationSDK-1.8.549.zip",
+            checksum: "1ac7b93798c4ce758b5c479eb9067f38cda8f09bf3e9a76e46b65faa663155f6"
          ),
    ]
 )
